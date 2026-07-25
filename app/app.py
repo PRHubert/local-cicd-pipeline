@@ -7,7 +7,7 @@ app = Flask(__name__)
 @app.route("/")
 def hello():
     return (
-        f"<h1>Hello from my CI/CD Pipeline!</h1>"
+        f"<h1>This is the new greeting text to test Jenkins</h1>"
         f"<p>Hostname (container id): {socket.gethostname()}</p>"
         f"<p>Server time: {datetime.datetime.utcnow()} UTC</p>"
     )
